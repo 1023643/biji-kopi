@@ -2,7 +2,14 @@
 
 Aplikasi e-commerce sederhana untuk penjualan biji kopi nusantara, dibangun dengan PHP Native dan MySQL. Platform ini menghubungkan petani kopi (Seller) dengan penikmat kopi (Buyer).
 
-![Hero Banner](https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&q=80)
+![Home Page](assets/screenshots/home.png)
+
+## 📸 Screeenshots
+
+<div style="display: flex; gap: 10px;">
+  <img src="assets/screenshots/login.png" alt="Login Page" width="45%">
+  <img src="assets/screenshots/seller_dashboard.png" alt="Seller Dashboard" width="45%">
+</div>
 
 ## ✨ Fitur Utama
 
